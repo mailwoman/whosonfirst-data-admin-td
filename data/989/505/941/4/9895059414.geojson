@@ -9,6 +9,18 @@
     "geom:bbox":"21.83381,13.58593,21.83381,13.58593",
     "geom:latitude":13.58593,
     "geom:longitude":21.83381,
+    "gn:admin1_code":"12",
+    "gn:asciiname":"Treguine",
+    "gn:country_code":"TD",
+    "gn:dem":814,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12747078,
+    "gn:latitude":13.58593,
+    "gn:longitude":21.83381,
+    "gn:modification_date":"2024-03-12",
+    "gn:name":"Treguine",
+    "gn:timezone":"Africa/Ndjamena",
     "iso:country":"TD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091901205 (Assoungha), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12747078: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12747078"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895059414,
-    "wof:lastmodified":1795735030,
+    "wof:lastmodified":1795933175,
     "wof:name":"Treguine",
     "wof:parent_id":1091901205,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"16.03019,14.25956,16.03019,14.25956",
     "geom:latitude":14.25956,
     "geom:longitude":16.03019,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Dirguine",
+    "gn:country_code":"TD",
+    "gn:dem":314,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12492523,
+    "gn:latitude":14.25956,
+    "gn:longitude":16.03019,
+    "gn:modification_date":"2022-07-08",
+    "gn:name":"Dirguine",
+    "gn:timezone":"Africa/Ndjamena",
     "iso:country":"TD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091901525 (Barh-El-Gazel Nord), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12492523: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12492523"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895059317,
-    "wof:lastmodified":1795735030,
+    "wof:lastmodified":1795933175,
     "wof:name":"Dirguine",
     "wof:parent_id":1091901525,
     "wof:placetype":"locality",

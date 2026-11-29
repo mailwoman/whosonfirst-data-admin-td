@@ -9,6 +9,18 @@
     "geom:bbox":"18.35288,13.25309,18.35288,13.25309",
     "geom:latitude":13.25309,
     "geom:longitude":18.35288,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Djokhane Est",
+    "gn:country_code":"TD",
+    "gn:dem":313,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12492620,
+    "gn:latitude":13.25309,
+    "gn:longitude":18.35288,
+    "gn:modification_date":"2022-07-08",
+    "gn:name":"Djokhan\u00e9 Est",
+    "gn:timezone":"Africa/Ndjamena",
     "iso:country":"TD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091901485 (Batha Ouest), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12492620: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12492620"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895059399,
-    "wof:lastmodified":1795735030,
+    "wof:lastmodified":1795933175,
     "wof:name":"Djokhan\u00e9 Est",
     "wof:parent_id":1091901485,
     "wof:placetype":"locality",

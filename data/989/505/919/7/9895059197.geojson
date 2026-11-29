@@ -9,6 +9,18 @@
     "geom:bbox":"22.12752,14.93588,22.12752,14.93588",
     "geom:latitude":14.93588,
     "geom:longitude":22.12752,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Charaguine",
+    "gn:country_code":"TD",
+    "gn:dem":964,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12492394,
+    "gn:latitude":14.93588,
+    "gn:longitude":22.12752,
+    "gn:modification_date":"2022-07-07",
+    "gn:name":"Charaguine",
+    "gn:timezone":"Africa/Ndjamena",
     "iso:country":"TD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091901453 (Iriba), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12492394: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12492394"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895059197,
-    "wof:lastmodified":1795735030,
+    "wof:lastmodified":1795933175,
     "wof:name":"Charaguine",
     "wof:parent_id":1091901453,
     "wof:placetype":"locality",

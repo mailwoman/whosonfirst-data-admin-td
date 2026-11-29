@@ -9,6 +9,18 @@
     "geom:bbox":"22.43556,14.19205,22.43556,14.19205",
     "geom:latitude":14.19205,
     "geom:longitude":22.43556,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Birak Mabrouka II",
+    "gn:country_code":"TD",
+    "gn:dem":1003,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12492247,
+    "gn:latitude":14.19205,
+    "gn:longitude":22.43556,
+    "gn:modification_date":"2022-07-07",
+    "gn:name":"Birak Mabrouka II",
+    "gn:timezone":"Africa/Ndjamena",
     "iso:country":"TD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091901349 (Dar Tama), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12492247: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12492247"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895059066,
-    "wof:lastmodified":1795735030,
+    "wof:lastmodified":1795933175,
     "wof:name":"Birak Mabrouka II",
     "wof:parent_id":1091901349,
     "wof:placetype":"locality",

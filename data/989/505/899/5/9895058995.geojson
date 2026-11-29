@@ -9,6 +9,18 @@
     "geom:bbox":"22.05713,14.4426,22.05713,14.4426",
     "geom:latitude":14.4426,
     "geom:longitude":22.05713,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Faki Boukour",
+    "gn:country_code":"TD",
+    "gn:dem":1006,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12492176,
+    "gn:latitude":14.4426,
+    "gn:longitude":22.05713,
+    "gn:modification_date":"2022-07-07",
+    "gn:name":"Faki Boukour",
+    "gn:timezone":"Africa/Ndjamena",
     "iso:country":"TD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091901349 (Dar Tama), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12492176: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12492176"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058995,
-    "wof:lastmodified":1795735030,
+    "wof:lastmodified":1795933175,
     "wof:name":"Faki Boukour",
     "wof:parent_id":1091901349,
     "wof:placetype":"locality",

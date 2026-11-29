@@ -9,6 +9,18 @@
     "geom:bbox":"15.73149,13.94622,15.73149,13.94622",
     "geom:latitude":13.94622,
     "geom:longitude":15.73149,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Mouchichade",
+    "gn:country_code":"TD",
+    "gn:dem":308,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12492533,
+    "gn:latitude":13.94622,
+    "gn:longitude":15.73149,
+    "gn:modification_date":"2022-07-08",
+    "gn:name":"Mouchichade",
+    "gn:timezone":"Africa/Ndjamena",
     "iso:country":"TD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091901247 (Barh-El-Gazel Sud), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12492533: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12492533"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895059327,
-    "wof:lastmodified":1795735030,
+    "wof:lastmodified":1795933175,
     "wof:name":"Mouchichade",
     "wof:parent_id":1091901247,
     "wof:placetype":"locality",

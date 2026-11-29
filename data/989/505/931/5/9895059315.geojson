@@ -9,6 +9,18 @@
     "geom:bbox":"15.01788,14.92064,15.01788,14.92064",
     "geom:latitude":14.92064,
     "geom:longitude":15.01788,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"Soultaye",
+    "gn:country_code":"TD",
+    "gn:dem":352,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12492521,
+    "gn:latitude":14.92064,
+    "gn:longitude":15.01788,
+    "gn:modification_date":"2022-07-08",
+    "gn:name":"Soultaye",
+    "gn:timezone":"Africa/Ndjamena",
     "iso:country":"TD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091901571 (Nord Kanem), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12492521: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12492521"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895059315,
-    "wof:lastmodified":1795735030,
+    "wof:lastmodified":1795933175,
     "wof:name":"Soultaye",
     "wof:parent_id":1091901571,
     "wof:placetype":"locality",

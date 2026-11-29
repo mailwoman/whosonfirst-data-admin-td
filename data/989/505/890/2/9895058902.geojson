@@ -9,6 +9,18 @@
     "geom:bbox":"21.97981,14.46895,21.97981,14.46895",
     "geom:latitude":14.46895,
     "geom:longitude":21.97981,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Narone",
+    "gn:country_code":"TD",
+    "gn:dem":987,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12492076,
+    "gn:latitude":14.46895,
+    "gn:longitude":21.97981,
+    "gn:modification_date":"2022-07-07",
+    "gn:name":"Narone",
+    "gn:timezone":"Africa/Ndjamena",
     "iso:country":"TD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091901349 (Dar Tama), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12492076: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12492076"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058902,
-    "wof:lastmodified":1795735030,
+    "wof:lastmodified":1795933175,
     "wof:name":"Narone",
     "wof:parent_id":1091901349,
     "wof:placetype":"locality",

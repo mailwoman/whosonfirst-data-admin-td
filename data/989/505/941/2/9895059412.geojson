@@ -9,6 +9,18 @@
     "geom:bbox":"15.7513,12.9881,15.7513,12.9881",
     "geom:latitude":12.9881,
     "geom:longitude":15.7513,
+    "gn:admin1_code":"18",
+    "gn:asciiname":"Mara",
+    "gn:country_code":"TD",
+    "gn:dem":262,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12720085,
+    "gn:latitude":12.9881,
+    "gn:longitude":15.7513,
+    "gn:modification_date":"2024-02-09",
+    "gn:name":"Mara",
+    "gn:timezone":"Africa/Ndjamena",
     "iso:country":"TD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091901071 (Dagana), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12720085: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12720085"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895059412,
-    "wof:lastmodified":1795735030,
+    "wof:lastmodified":1795933175,
     "wof:name":"Mara",
     "wof:parent_id":1091901071,
     "wof:placetype":"locality",

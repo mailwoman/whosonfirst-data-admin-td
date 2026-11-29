@@ -9,6 +9,18 @@
     "geom:bbox":"22.06283,14.43687,22.06283,14.43687",
     "geom:latitude":14.43687,
     "geom:longitude":22.06283,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Raroua",
+    "gn:country_code":"TD",
+    "gn:dem":1022,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12492376,
+    "gn:latitude":14.43687,
+    "gn:longitude":22.06283,
+    "gn:modification_date":"2022-07-07",
+    "gn:name":"Raroua",
+    "gn:timezone":"Africa/Ndjamena",
     "iso:country":"TD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091901349 (Dar Tama), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12492376: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12492376"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895059179,
-    "wof:lastmodified":1795735030,
+    "wof:lastmodified":1795933175,
     "wof:name":"Raroua",
     "wof:parent_id":1091901349,
     "wof:placetype":"locality",

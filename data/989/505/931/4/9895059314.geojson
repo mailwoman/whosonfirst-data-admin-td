@@ -9,6 +9,18 @@
     "geom:bbox":"15.09921,13.75221,15.09921,13.75221",
     "geom:latitude":13.75221,
     "geom:longitude":15.09921,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"Kiranga",
+    "gn:country_code":"TD",
+    "gn:dem":313,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12492520,
+    "gn:latitude":13.75221,
+    "gn:longitude":15.09921,
+    "gn:modification_date":"2022-07-08",
+    "gn:name":"Kiranga",
+    "gn:timezone":"Africa/Ndjamena",
     "iso:country":"TD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091901305 (Kanem), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12492520: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12492520"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895059314,
-    "wof:lastmodified":1795735030,
+    "wof:lastmodified":1795933175,
     "wof:name":"Kiranga",
     "wof:parent_id":1091901305,
     "wof:placetype":"locality",

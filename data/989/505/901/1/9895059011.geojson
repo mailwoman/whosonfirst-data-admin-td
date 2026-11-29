@@ -9,6 +9,18 @@
     "geom:bbox":"22.05191,14.4649,22.05191,14.4649",
     "geom:latitude":14.4649,
     "geom:longitude":22.05191,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Arouadi",
+    "gn:country_code":"TD",
+    "gn:dem":1023,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12492192,
+    "gn:latitude":14.4649,
+    "gn:longitude":22.05191,
+    "gn:modification_date":"2022-07-07",
+    "gn:name":"Arouadi",
+    "gn:timezone":"Africa/Ndjamena",
     "iso:country":"TD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091901349 (Dar Tama), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12492192: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12492192"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895059011,
-    "wof:lastmodified":1795735030,
+    "wof:lastmodified":1795933175,
     "wof:name":"Arouadi",
     "wof:parent_id":1091901349,
     "wof:placetype":"locality",

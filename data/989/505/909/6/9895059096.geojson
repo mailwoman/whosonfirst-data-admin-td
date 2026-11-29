@@ -9,6 +9,18 @@
     "geom:bbox":"20.70856,14.72698,20.70856,14.72698",
     "geom:latitude":14.72698,
     "geom:longitude":20.70856,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Kataria Saker",
+    "gn:country_code":"TD",
+    "gn:dem":453,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12492280,
+    "gn:latitude":14.72698,
+    "gn:longitude":20.70856,
+    "gn:modification_date":"2022-07-07",
+    "gn:name":"Kataria Saker",
+    "gn:timezone":"Africa/Ndjamena",
     "iso:country":"TD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091901409 (Biltine), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12492280: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12492280"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895059096,
-    "wof:lastmodified":1795735030,
+    "wof:lastmodified":1795933175,
     "wof:name":"Kataria Saker",
     "wof:parent_id":1091901409,
     "wof:placetype":"locality",

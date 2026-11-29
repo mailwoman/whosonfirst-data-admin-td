@@ -9,6 +9,18 @@
     "geom:bbox":"21.74599,14.40345,21.74599,14.40345",
     "geom:latitude":14.40345,
     "geom:longitude":21.74599,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Q. Barounga",
+    "gn:country_code":"TD",
+    "gn:dem":962,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12492363,
+    "gn:latitude":14.40345,
+    "gn:longitude":21.74599,
+    "gn:modification_date":"2022-07-07",
+    "gn:name":"Q. Barounga",
+    "gn:timezone":"Africa/Ndjamena",
     "iso:country":"TD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091901349 (Dar Tama), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12492363: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12492363"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895059166,
-    "wof:lastmodified":1795735030,
+    "wof:lastmodified":1795933175,
     "wof:name":"Q. Barounga",
     "wof:parent_id":1091901349,
     "wof:placetype":"locality",

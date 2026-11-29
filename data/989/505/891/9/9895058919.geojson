@@ -9,6 +9,18 @@
     "geom:bbox":"21.98314,14.43313,21.98314,14.43313",
     "geom:latitude":14.43313,
     "geom:longitude":21.98314,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Mamour",
+    "gn:country_code":"TD",
+    "gn:dem":1004,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12492096,
+    "gn:latitude":14.43313,
+    "gn:longitude":21.98314,
+    "gn:modification_date":"2022-07-07",
+    "gn:name":"Mamour",
+    "gn:timezone":"Africa/Ndjamena",
     "iso:country":"TD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091901349 (Dar Tama), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12492096: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12492096"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058919,
-    "wof:lastmodified":1795735030,
+    "wof:lastmodified":1795933175,
     "wof:name":"Mamour",
     "wof:parent_id":1091901349,
     "wof:placetype":"locality",

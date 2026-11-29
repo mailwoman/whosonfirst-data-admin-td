@@ -9,6 +9,18 @@
     "geom:bbox":"22.13723,15.66791,22.13723,15.66791",
     "geom:latitude":15.66791,
     "geom:longitude":22.13723,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Korgna",
+    "gn:country_code":"TD",
+    "gn:dem":853,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12492353,
+    "gn:latitude":15.66791,
+    "gn:longitude":22.13723,
+    "gn:modification_date":"2022-07-07",
+    "gn:name":"Korgna",
+    "gn:timezone":"Africa/Ndjamena",
     "iso:country":"TD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091901453 (Iriba), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12492353: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12492353"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895059156,
-    "wof:lastmodified":1795735030,
+    "wof:lastmodified":1795933175,
     "wof:name":"Korgna",
     "wof:parent_id":1091901453,
     "wof:placetype":"locality",

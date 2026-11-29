@@ -9,6 +9,18 @@
     "geom:bbox":"18.20735,13.2768,18.20735,13.2768",
     "geom:latitude":13.2768,
     "geom:longitude":18.20735,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Ab Ouhadji",
+    "gn:country_code":"TD",
+    "gn:dem":307,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12492610,
+    "gn:latitude":13.2768,
+    "gn:longitude":18.20735,
+    "gn:modification_date":"2022-07-08",
+    "gn:name":"Ab Ouhadji",
+    "gn:timezone":"Africa/Ndjamena",
     "iso:country":"TD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091901485 (Batha Ouest), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12492610: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12492610"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895059393,
-    "wof:lastmodified":1795735030,
+    "wof:lastmodified":1795933175,
     "wof:name":"Ab Ouhadji",
     "wof:parent_id":1091901485,
     "wof:placetype":"locality",

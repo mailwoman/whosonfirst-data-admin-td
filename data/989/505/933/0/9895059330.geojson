@@ -9,6 +9,18 @@
     "geom:bbox":"16.28653,13.39016,16.28653,13.39016",
     "geom:latitude":13.39016,
     "geom:longitude":16.28653,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Bohoro",
+    "gn:country_code":"TD",
+    "gn:dem":305,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12492536,
+    "gn:latitude":13.39016,
+    "gn:longitude":16.28653,
+    "gn:modification_date":"2022-07-08",
+    "gn:name":"Bohoro",
+    "gn:timezone":"Africa/Ndjamena",
     "iso:country":"TD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091901733 (Barh-El-Gazel Ouest), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12492536: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12492536"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895059330,
-    "wof:lastmodified":1795735030,
+    "wof:lastmodified":1795933175,
     "wof:name":"Bohoro",
     "wof:parent_id":1091901733,
     "wof:placetype":"locality",

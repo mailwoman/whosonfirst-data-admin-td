@@ -9,6 +9,18 @@
     "geom:bbox":"22.00327,14.49497,22.00327,14.49497",
     "geom:latitude":14.49497,
     "geom:longitude":22.00327,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Angoro Saker",
+    "gn:country_code":"TD",
+    "gn:dem":974,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12492230,
+    "gn:latitude":14.49497,
+    "gn:longitude":22.00327,
+    "gn:modification_date":"2022-07-07",
+    "gn:name":"Angoro Saker",
+    "gn:timezone":"Africa/Ndjamena",
     "iso:country":"TD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091901349 (Dar Tama), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12492230: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12492230"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895059049,
-    "wof:lastmodified":1795735030,
+    "wof:lastmodified":1795933175,
     "wof:name":"Angoro Saker",
     "wof:parent_id":1091901349,
     "wof:placetype":"locality",

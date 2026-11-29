@@ -9,6 +9,18 @@
     "geom:bbox":"14.84684,13.84327,14.84684,13.84327",
     "geom:latitude":13.84327,
     "geom:longitude":14.84684,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"Kekedina",
+    "gn:country_code":"TD",
+    "gn:dem":314,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13527298,
+    "gn:latitude":13.84327,
+    "gn:longitude":14.84684,
+    "gn:modification_date":"2025-10-10",
+    "gn:name":"Kekedina",
+    "gn:timezone":"Africa/Ndjamena",
     "iso:country":"TD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091901305 (Kanem), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13527298: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13527298"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895059425,
-    "wof:lastmodified":1795735030,
+    "wof:lastmodified":1795933175,
     "wof:name":"Kekedina",
     "wof:parent_id":1091901305,
     "wof:placetype":"locality",

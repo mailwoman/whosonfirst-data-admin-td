@@ -9,6 +9,18 @@
     "geom:bbox":"21.99998,14.49427,21.99998,14.49427",
     "geom:latitude":14.49427,
     "geom:longitude":21.99998,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Aoure",
+    "gn:country_code":"TD",
+    "gn:dem":982,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12492139,
+    "gn:latitude":14.49427,
+    "gn:longitude":21.99998,
+    "gn:modification_date":"2022-07-07",
+    "gn:name":"Aoure",
+    "gn:timezone":"Africa/Ndjamena",
     "iso:country":"TD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091901349 (Dar Tama), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12492139: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12492139"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058959,
-    "wof:lastmodified":1795735030,
+    "wof:lastmodified":1795933175,
     "wof:name":"Aoure",
     "wof:parent_id":1091901349,
     "wof:placetype":"locality",

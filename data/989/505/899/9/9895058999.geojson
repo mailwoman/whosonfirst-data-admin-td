@@ -9,6 +9,18 @@
     "geom:bbox":"22.06443,14.43911,22.06443,14.43911",
     "geom:latitude":14.43911,
     "geom:longitude":22.06443,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Margue Kabir",
+    "gn:country_code":"TD",
+    "gn:dem":1022,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12492180,
+    "gn:latitude":14.43911,
+    "gn:longitude":22.06443,
+    "gn:modification_date":"2022-07-07",
+    "gn:name":"Margu\u00e9 Kabir",
+    "gn:timezone":"Africa/Ndjamena",
     "iso:country":"TD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091901349 (Dar Tama), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12492180: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12492180"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058999,
-    "wof:lastmodified":1795735030,
+    "wof:lastmodified":1795933175,
     "wof:name":"Margu\u00e9 Kabir",
     "wof:parent_id":1091901349,
     "wof:placetype":"locality",

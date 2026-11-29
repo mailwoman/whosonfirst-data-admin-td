@@ -9,6 +9,18 @@
     "geom:bbox":"16.57092,14.17619,16.57092,14.17619",
     "geom:latitude":14.17619,
     "geom:longitude":16.57092,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Soudoun",
+    "gn:country_code":"TD",
+    "gn:dem":289,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12492582,
+    "gn:latitude":14.17619,
+    "gn:longitude":16.57092,
+    "gn:modification_date":"2022-07-08",
+    "gn:name":"Soudoun",
+    "gn:timezone":"Africa/Ndjamena",
     "iso:country":"TD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091901525 (Barh-El-Gazel Nord), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12492582: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12492582"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895059372,
-    "wof:lastmodified":1795735030,
+    "wof:lastmodified":1795933175,
     "wof:name":"Soudoun",
     "wof:parent_id":1091901525,
     "wof:placetype":"locality",

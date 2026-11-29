@@ -9,6 +9,18 @@
     "geom:bbox":"21.48364,12.37621,21.48364,12.37621",
     "geom:latitude":12.37621,
     "geom:longitude":21.48364,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Aradip",
+    "gn:country_code":"TD",
+    "gn:dem":601,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12492446,
+    "gn:latitude":12.37621,
+    "gn:longitude":21.48364,
+    "gn:modification_date":"2022-07-07",
+    "gn:name":"Aradip",
+    "gn:timezone":"Africa/Ndjamena",
     "iso:country":"TD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091900861 (Kimiti), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12492446: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12492446"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895059248,
-    "wof:lastmodified":1795735030,
+    "wof:lastmodified":1795933175,
     "wof:name":"Aradip",
     "wof:parent_id":1091900861,
     "wof:placetype":"locality",
