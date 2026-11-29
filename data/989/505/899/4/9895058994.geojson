@@ -9,6 +9,18 @@
     "geom:bbox":"22.05451,14.44489,22.05451,14.44489",
     "geom:latitude":14.44489,
     "geom:longitude":22.05451,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Effire",
+    "gn:country_code":"TD",
+    "gn:dem":1006,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12492175,
+    "gn:latitude":14.44489,
+    "gn:longitude":22.05451,
+    "gn:modification_date":"2022-07-07",
+    "gn:name":"Effir\u00e9",
+    "gn:timezone":"Africa/Ndjamena",
     "iso:country":"TD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091901349 (Dar Tama), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12492175: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12492175"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058994,
-    "wof:lastmodified":1795735030,
+    "wof:lastmodified":1795933175,
     "wof:name":"Effir\u00e9",
     "wof:parent_id":1091901349,
     "wof:placetype":"locality",

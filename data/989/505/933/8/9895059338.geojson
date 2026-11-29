@@ -9,6 +9,18 @@
     "geom:bbox":"16.69378,13.15339,16.69378,13.15339",
     "geom:latitude":13.15339,
     "geom:longitude":16.69378,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Chabaga",
+    "gn:country_code":"TD",
+    "gn:dem":270,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12492544,
+    "gn:latitude":13.15339,
+    "gn:longitude":16.69378,
+    "gn:modification_date":"2022-07-08",
+    "gn:name":"Chabaga",
+    "gn:timezone":"Africa/Ndjamena",
     "iso:country":"TD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091901247 (Barh-El-Gazel Sud), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12492544: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12492544"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895059338,
-    "wof:lastmodified":1795735030,
+    "wof:lastmodified":1795933175,
     "wof:name":"Chabaga",
     "wof:parent_id":1091901247,
     "wof:placetype":"locality",

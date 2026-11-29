@@ -9,7 +9,19 @@
     "geom:bbox":"18.5385,18.15223,18.5385,18.15223",
     "geom:latitude":18.15223,
     "geom:longitude":18.5385,
+    "gn:admin1_code":"23",
+    "gn:asciiname":"Kirdimi",
+    "gn:country_code":"TD",
+    "gn:dem":285,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12640347,
+    "gn:latitude":18.15223,
+    "gn:longitude":18.5385,
+    "gn:modification_date":"2023-11-29",
+    "gn:name":"Kirdimi",
     "gn:population":9345,
+    "gn:timezone":"Africa/Ndjamena",
     "iso:country":"TD",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091901887 (Borkou Yala), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12640347: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12640347"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895059410,
-    "wof:lastmodified":1795735030,
+    "wof:lastmodified":1795933175,
     "wof:name":"Kirdimi",
     "wof:parent_id":1091901887,
     "wof:placetype":"locality",

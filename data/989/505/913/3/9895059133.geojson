@@ -9,6 +9,18 @@
     "geom:bbox":"22.11447,15.65044,22.11447,15.65044",
     "geom:latitude":15.65044,
     "geom:longitude":22.11447,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Guira",
+    "gn:country_code":"TD",
+    "gn:dem":844,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12492330,
+    "gn:latitude":15.65044,
+    "gn:longitude":22.11447,
+    "gn:modification_date":"2022-07-07",
+    "gn:name":"Guira",
+    "gn:timezone":"Africa/Ndjamena",
     "iso:country":"TD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091901453 (Iriba), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12492330: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12492330"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895059133,
-    "wof:lastmodified":1795735030,
+    "wof:lastmodified":1795933175,
     "wof:name":"Guira",
     "wof:parent_id":1091901453,
     "wof:placetype":"locality",

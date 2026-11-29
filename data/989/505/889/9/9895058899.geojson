@@ -9,6 +9,18 @@
     "geom:bbox":"21.97959,14.46174,21.97959,14.46174",
     "geom:latitude":14.46174,
     "geom:longitude":21.97959,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Hille Djedid",
+    "gn:country_code":"TD",
+    "gn:dem":999,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12492073,
+    "gn:latitude":14.46174,
+    "gn:longitude":21.97959,
+    "gn:modification_date":"2022-07-07",
+    "gn:name":"Hille Djedid",
+    "gn:timezone":"Africa/Ndjamena",
     "iso:country":"TD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091901349 (Dar Tama), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12492073: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12492073"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058899,
-    "wof:lastmodified":1795735030,
+    "wof:lastmodified":1795933175,
     "wof:name":"Hille Djedid",
     "wof:parent_id":1091901349,
     "wof:placetype":"locality",

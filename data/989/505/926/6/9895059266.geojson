@@ -9,6 +9,18 @@
     "geom:bbox":"22.81373,11.13532,22.81373,11.13532",
     "geom:latitude":11.13532,
     "geom:longitude":22.81373,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Margachaaga",
+    "gn:country_code":"TD",
+    "gn:dem":539,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12492465,
+    "gn:latitude":11.13532,
+    "gn:longitude":22.81373,
+    "gn:modification_date":"2022-07-07",
+    "gn:name":"Margachaaga",
+    "gn:timezone":"Africa/Ndjamena",
     "iso:country":"TD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091900861 (Kimiti), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12492465: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12492465"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895059266,
-    "wof:lastmodified":1795735030,
+    "wof:lastmodified":1795933175,
     "wof:name":"Margachaaga",
     "wof:parent_id":1091900861,
     "wof:placetype":"locality",

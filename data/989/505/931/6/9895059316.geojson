@@ -9,6 +9,18 @@
     "geom:bbox":"17.34767,13.97187,17.34767,13.97187",
     "geom:latitude":13.97187,
     "geom:longitude":17.34767,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Yiguey",
+    "gn:country_code":"TD",
+    "gn:dem":282,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12492522,
+    "gn:latitude":13.97187,
+    "gn:longitude":17.34767,
+    "gn:modification_date":"2022-07-08",
+    "gn:name":"Yiguey",
+    "gn:timezone":"Africa/Ndjamena",
     "iso:country":"TD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091901525 (Barh-El-Gazel Nord), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12492522: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12492522"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895059316,
-    "wof:lastmodified":1795735030,
+    "wof:lastmodified":1795933175,
     "wof:name":"Yiguey",
     "wof:parent_id":1091901525,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"21.47858,12.4167,21.47858,12.4167",
     "geom:latitude":12.4167,
     "geom:longitude":21.47858,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Gozamir",
+    "gn:country_code":"TD",
+    "gn:dem":612,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12492447,
+    "gn:latitude":12.4167,
+    "gn:longitude":21.47858,
+    "gn:modification_date":"2022-07-07",
+    "gn:name":"Gozamir",
+    "gn:timezone":"Africa/Ndjamena",
     "iso:country":"TD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091900861 (Kimiti), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12492447: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12492447"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895059249,
-    "wof:lastmodified":1795735030,
+    "wof:lastmodified":1795933175,
     "wof:name":"Gozamir",
     "wof:parent_id":1091900861,
     "wof:placetype":"locality",

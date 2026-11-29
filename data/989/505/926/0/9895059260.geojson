@@ -9,6 +9,18 @@
     "geom:bbox":"22.793,11.11035,22.793,11.11035",
     "geom:latitude":11.11035,
     "geom:longitude":22.793,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Tamassi",
+    "gn:country_code":"TD",
+    "gn:dem":516,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12492459,
+    "gn:latitude":11.11035,
+    "gn:longitude":22.793,
+    "gn:modification_date":"2022-07-07",
+    "gn:name":"Tamassi",
+    "gn:timezone":"Africa/Ndjamena",
     "iso:country":"TD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091900861 (Kimiti), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12492459: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12492459"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895059260,
-    "wof:lastmodified":1795735030,
+    "wof:lastmodified":1795933175,
     "wof:name":"Tamassi",
     "wof:parent_id":1091900861,
     "wof:placetype":"locality",

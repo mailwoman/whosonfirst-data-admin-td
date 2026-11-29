@@ -9,6 +9,18 @@
     "geom:bbox":"20.71307,14.7232,20.71307,14.7232",
     "geom:latitude":14.7232,
     "geom:longitude":20.71307,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Wiwate",
+    "gn:country_code":"TD",
+    "gn:dem":462,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12492281,
+    "gn:latitude":14.7232,
+    "gn:longitude":20.71307,
+    "gn:modification_date":"2022-07-07",
+    "gn:name":"Wiwate",
+    "gn:timezone":"Africa/Ndjamena",
     "iso:country":"TD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091901409 (Biltine), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12492281: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12492281"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895059097,
-    "wof:lastmodified":1795735030,
+    "wof:lastmodified":1795933175,
     "wof:name":"Wiwate",
     "wof:parent_id":1091901409,
     "wof:placetype":"locality",

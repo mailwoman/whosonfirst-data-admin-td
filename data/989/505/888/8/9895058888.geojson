@@ -9,6 +9,18 @@
     "geom:bbox":"15.29198,14.51554,15.29198,14.51554",
     "geom:latitude":14.51554,
     "geom:longitude":15.29198,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"Koulanga",
+    "gn:country_code":"TD",
+    "gn:dem":319,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":6983846,
+    "gn:latitude":14.51554,
+    "gn:longitude":15.29198,
+    "gn:modification_date":"2022-07-08",
+    "gn:name":"Koulanga",
+    "gn:timezone":"Africa/Ndjamena",
     "iso:country":"TD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091901305 (Kanem), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 6983846: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/6983846"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058888,
-    "wof:lastmodified":1795735030,
+    "wof:lastmodified":1795933175,
     "wof:name":"Koulanga",
     "wof:parent_id":1091901305,
     "wof:placetype":"locality",

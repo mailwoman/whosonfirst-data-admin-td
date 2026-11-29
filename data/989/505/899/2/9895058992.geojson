@@ -9,6 +9,18 @@
     "geom:bbox":"18.34041,13.20998,18.34041,13.20998",
     "geom:latitude":13.20998,
     "geom:longitude":18.34041,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Hayal Matar",
+    "gn:country_code":"TD",
+    "gn:dem":295,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12492172,
+    "gn:latitude":13.20998,
+    "gn:longitude":18.34041,
+    "gn:modification_date":"2022-07-07",
+    "gn:name":"Hayal Matar",
+    "gn:timezone":"Africa/Ndjamena",
     "iso:country":"TD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091901485 (Batha Ouest), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12492172: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12492172"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058992,
-    "wof:lastmodified":1795735030,
+    "wof:lastmodified":1795933175,
     "wof:name":"Hayal Matar",
     "wof:parent_id":1091901485,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"16.67681,13.14752,16.67681,13.14752",
     "geom:latitude":13.14752,
     "geom:longitude":16.67681,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Raguid-bara",
+    "gn:country_code":"TD",
+    "gn:dem":271,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12492543,
+    "gn:latitude":13.14752,
+    "gn:longitude":16.67681,
+    "gn:modification_date":"2022-07-08",
+    "gn:name":"Raguid-bara",
+    "gn:timezone":"Africa/Ndjamena",
     "iso:country":"TD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091901247 (Barh-El-Gazel Sud), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12492543: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12492543"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895059337,
-    "wof:lastmodified":1795735030,
+    "wof:lastmodified":1795933175,
     "wof:name":"Raguid-bara",
     "wof:parent_id":1091901247,
     "wof:placetype":"locality",

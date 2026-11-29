@@ -9,6 +9,18 @@
     "geom:bbox":"16.06808,13.45322,16.06808,13.45322",
     "geom:latitude":13.45322,
     "geom:longitude":16.06808,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Maraou",
+    "gn:country_code":"TD",
+    "gn:dem":292,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12492509,
+    "gn:latitude":13.45322,
+    "gn:longitude":16.06808,
+    "gn:modification_date":"2022-07-08",
+    "gn:name":"Maraou",
+    "gn:timezone":"Africa/Ndjamena",
     "iso:country":"TD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091901733 (Barh-El-Gazel Ouest), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12492509: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12492509"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895059303,
-    "wof:lastmodified":1795735030,
+    "wof:lastmodified":1795933175,
     "wof:name":"Maraou",
     "wof:parent_id":1091901733,
     "wof:placetype":"locality",

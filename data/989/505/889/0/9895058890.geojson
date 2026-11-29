@@ -9,6 +9,18 @@
     "geom:bbox":"16.22424,20.41823,16.22424,20.41823",
     "geom:latitude":20.41823,
     "geom:longitude":16.22424,
+    "gn:admin1_code":"26",
+    "gn:asciiname":"Zouarche",
+    "gn:country_code":"TD",
+    "gn:dem":685,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11857045,
+    "gn:latitude":20.41823,
+    "gn:longitude":16.22424,
+    "gn:modification_date":"2018-04-20",
+    "gn:name":"Zouarch\u00e8",
+    "gn:timezone":"Africa/Ndjamena",
     "iso:country":"TD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091901659 (Tibesti Ouest), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11857045: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11857045"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058890,
-    "wof:lastmodified":1795735030,
+    "wof:lastmodified":1795933175,
     "wof:name":"Zouarch\u00e8",
     "wof:parent_id":1091901659,
     "wof:placetype":"locality",

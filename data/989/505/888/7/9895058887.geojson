@@ -9,6 +9,18 @@
     "geom:bbox":"15.03636,14.91183,15.03636,14.91183",
     "geom:latitude":14.91183,
     "geom:longitude":15.03636,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"Arianga",
+    "gn:country_code":"TD",
+    "gn:dem":349,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":6983760,
+    "gn:latitude":14.91183,
+    "gn:longitude":15.03636,
+    "gn:modification_date":"2022-07-08",
+    "gn:name":"Arianga",
+    "gn:timezone":"Africa/Ndjamena",
     "iso:country":"TD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091901571 (Nord Kanem), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 6983760: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/6983760"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058887,
-    "wof:lastmodified":1795735030,
+    "wof:lastmodified":1795933175,
     "wof:name":"Arianga",
     "wof:parent_id":1091901571,
     "wof:placetype":"locality",

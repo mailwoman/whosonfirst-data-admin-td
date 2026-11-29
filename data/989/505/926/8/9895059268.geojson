@@ -9,6 +9,18 @@
     "geom:bbox":"22.80467,11.14564,22.80467,11.14564",
     "geom:latitude":11.14564,
     "geom:longitude":22.80467,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Laguia",
+    "gn:country_code":"TD",
+    "gn:dem":533,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12492467,
+    "gn:latitude":11.14564,
+    "gn:longitude":22.80467,
+    "gn:modification_date":"2022-07-07",
+    "gn:name":"Laguia",
+    "gn:timezone":"Africa/Ndjamena",
     "iso:country":"TD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091900861 (Kimiti), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12492467: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12492467"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895059268,
-    "wof:lastmodified":1795735030,
+    "wof:lastmodified":1795933175,
     "wof:name":"Laguia",
     "wof:parent_id":1091900861,
     "wof:placetype":"locality",

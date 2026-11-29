@@ -9,6 +9,18 @@
     "geom:bbox":"22.00012,14.48491,22.00012,14.48491",
     "geom:latitude":14.48491,
     "geom:longitude":22.00012,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Wadougourate",
+    "gn:country_code":"TD",
+    "gn:dem":998,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12492132,
+    "gn:latitude":14.48491,
+    "gn:longitude":22.00012,
+    "gn:modification_date":"2022-07-07",
+    "gn:name":"Wadougourate",
+    "gn:timezone":"Africa/Ndjamena",
     "iso:country":"TD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091901349 (Dar Tama), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12492132: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12492132"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058952,
-    "wof:lastmodified":1795735030,
+    "wof:lastmodified":1795933175,
     "wof:name":"Wadougourate",
     "wof:parent_id":1091901349,
     "wof:placetype":"locality",

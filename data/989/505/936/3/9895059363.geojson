@@ -9,6 +9,18 @@
     "geom:bbox":"16.21706,13.40349,16.21706,13.40349",
     "geom:latitude":13.40349,
     "geom:longitude":16.21706,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Koual",
+    "gn:country_code":"TD",
+    "gn:dem":259,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12492571,
+    "gn:latitude":13.40349,
+    "gn:longitude":16.21706,
+    "gn:modification_date":"2022-07-08",
+    "gn:name":"Koual",
+    "gn:timezone":"Africa/Ndjamena",
     "iso:country":"TD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091901733 (Barh-El-Gazel Ouest), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12492571: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12492571"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895059363,
-    "wof:lastmodified":1795735030,
+    "wof:lastmodified":1795933175,
     "wof:name":"Koual",
     "wof:parent_id":1091901733,
     "wof:placetype":"locality",

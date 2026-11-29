@@ -9,6 +9,18 @@
     "geom:bbox":"16.2278,14.4128,16.2278,14.4128",
     "geom:latitude":14.4128,
     "geom:longitude":16.2278,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Fredibe",
+    "gn:country_code":"TD",
+    "gn:dem":286,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":2432479,
+    "gn:latitude":14.4128,
+    "gn:longitude":16.2278,
+    "gn:modification_date":"2022-07-08",
+    "gn:name":"Fr\u00e9dib\u00e9",
+    "gn:timezone":"Africa/Ndjamena",
     "iso:country":"TD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091901525 (Barh-El-Gazel Nord), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2432479: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2432479"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058882,
-    "wof:lastmodified":1795735030,
+    "wof:lastmodified":1795933175,
     "wof:name":"Fr\u00e9dib\u00e9",
     "wof:parent_id":1091901525,
     "wof:placetype":"locality",

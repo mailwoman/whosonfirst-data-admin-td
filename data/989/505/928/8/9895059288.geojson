@@ -9,6 +9,18 @@
     "geom:bbox":"16.55651,13.78795,16.55651,13.78795",
     "geom:latitude":13.78795,
     "geom:longitude":16.55651,
+    "gn:admin1_code":"22",
+    "gn:asciiname":"Madrianga",
+    "gn:country_code":"TD",
+    "gn:dem":268,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12492488,
+    "gn:latitude":13.78795,
+    "gn:longitude":16.55651,
+    "gn:modification_date":"2022-07-07",
+    "gn:name":"Madrianga",
+    "gn:timezone":"Africa/Ndjamena",
     "iso:country":"TD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091901247 (Barh-El-Gazel Sud), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12492488: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12492488"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895059288,
-    "wof:lastmodified":1795735030,
+    "wof:lastmodified":1795933175,
     "wof:name":"Madrianga",
     "wof:parent_id":1091901247,
     "wof:placetype":"locality",

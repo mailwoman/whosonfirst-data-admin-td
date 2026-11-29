@@ -9,6 +9,18 @@
     "geom:bbox":"22.03642,14.45948,22.03642,14.45948",
     "geom:latitude":14.45948,
     "geom:longitude":22.03642,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Gnignimbaye",
+    "gn:country_code":"TD",
+    "gn:dem":1003,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12492164,
+    "gn:latitude":14.45948,
+    "gn:longitude":22.03642,
+    "gn:modification_date":"2022-07-07",
+    "gn:name":"Gnignimbaye",
+    "gn:timezone":"Africa/Ndjamena",
     "iso:country":"TD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091901349 (Dar Tama), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12492164: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12492164"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058984,
-    "wof:lastmodified":1795735030,
+    "wof:lastmodified":1795933175,
     "wof:name":"Gnignimbaye",
     "wof:parent_id":1091901349,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"15.51046,13.86683,15.51046,13.86683",
     "geom:latitude":13.86683,
     "geom:longitude":15.51046,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"Yogoranga",
+    "gn:country_code":"TD",
+    "gn:dem":307,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12492525,
+    "gn:latitude":13.86683,
+    "gn:longitude":15.51046,
+    "gn:modification_date":"2022-07-08",
+    "gn:name":"Yogoranga",
+    "gn:timezone":"Africa/Ndjamena",
     "iso:country":"TD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091901305 (Kanem), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12492525: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12492525"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895059319,
-    "wof:lastmodified":1795735030,
+    "wof:lastmodified":1795933175,
     "wof:name":"Yogoranga",
     "wof:parent_id":1091901305,
     "wof:placetype":"locality",

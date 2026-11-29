@@ -9,6 +9,18 @@
     "geom:bbox":"22.04084,14.45994,22.04084,14.45994",
     "geom:latitude":14.45994,
     "geom:longitude":22.04084,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Hiouri",
+    "gn:country_code":"TD",
+    "gn:dem":1003,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12492165,
+    "gn:latitude":14.45994,
+    "gn:longitude":22.04084,
+    "gn:modification_date":"2022-07-07",
+    "gn:name":"Hiouri",
+    "gn:timezone":"Africa/Ndjamena",
     "iso:country":"TD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091901349 (Dar Tama), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12492165: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12492165"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895058985,
-    "wof:lastmodified":1795735030,
+    "wof:lastmodified":1795933175,
     "wof:name":"Hiouri",
     "wof:parent_id":1091901349,
     "wof:placetype":"locality",

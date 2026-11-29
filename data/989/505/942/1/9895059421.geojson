@@ -9,6 +9,18 @@
     "geom:bbox":"22.59065,12.0517,22.59065,12.0517",
     "geom:latitude":12.0517,
     "geom:longitude":22.59065,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Anderessa",
+    "gn:country_code":"TD",
+    "gn:dem":547,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13060264,
+    "gn:latitude":12.0517,
+    "gn:longitude":22.59065,
+    "gn:modification_date":"2024-08-15",
+    "gn:name":"Anderessa",
+    "gn:timezone":"Africa/Khartoum",
     "iso:country":"TD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091900861 (Kimiti), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13060264: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13060264"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895059421,
-    "wof:lastmodified":1795735030,
+    "wof:lastmodified":1795933175,
     "wof:name":"Anderessa",
     "wof:parent_id":1091900861,
     "wof:placetype":"locality",

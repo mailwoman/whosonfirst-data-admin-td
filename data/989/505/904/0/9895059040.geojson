@@ -9,6 +9,18 @@
     "geom:bbox":"21.94393,14.62659,21.94393,14.62659",
     "geom:latitude":14.62659,
     "geom:longitude":21.94393,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Talouk",
+    "gn:country_code":"TD",
+    "gn:dem":947,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12492221,
+    "gn:latitude":14.62659,
+    "gn:longitude":21.94393,
+    "gn:modification_date":"2022-07-07",
+    "gn:name":"Talouk",
+    "gn:timezone":"Africa/Ndjamena",
     "iso:country":"TD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091901349 (Dar Tama), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12492221: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12492221"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895059040,
-    "wof:lastmodified":1795735030,
+    "wof:lastmodified":1795933175,
     "wof:name":"Talouk",
     "wof:parent_id":1091901349,
     "wof:placetype":"locality",

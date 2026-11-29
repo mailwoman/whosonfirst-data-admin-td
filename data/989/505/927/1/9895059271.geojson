@@ -9,6 +9,18 @@
     "geom:bbox":"22.82061,11.17294,22.82061,11.17294",
     "geom:latitude":11.17294,
     "geom:longitude":22.82061,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Assartini",
+    "gn:country_code":"TD",
+    "gn:dem":531,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12492470,
+    "gn:latitude":11.17294,
+    "gn:longitude":22.82061,
+    "gn:modification_date":"2022-07-07",
+    "gn:name":"Assartini",
+    "gn:timezone":"Africa/Ndjamena",
     "iso:country":"TD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091900861 (Kimiti), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12492470: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12492470"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895059271,
-    "wof:lastmodified":1795735030,
+    "wof:lastmodified":1795933175,
     "wof:name":"Assartini",
     "wof:parent_id":1091900861,
     "wof:placetype":"locality",

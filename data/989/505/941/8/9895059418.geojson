@@ -9,6 +9,18 @@
     "geom:bbox":"22.22166,12.70324,22.22166,12.70324",
     "geom:latitude":12.70324,
     "geom:longitude":22.22166,
+    "gn:admin1_code":"25",
+    "gn:asciiname":"Chuchumur",
+    "gn:country_code":"TD",
+    "gn:dem":664,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12902938,
+    "gn:latitude":12.70324,
+    "gn:longitude":22.22166,
+    "gn:modification_date":"2024-06-09",
+    "gn:name":"Chuchumur",
+    "gn:timezone":"Africa/Khartoum",
     "iso:country":"TD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091900861 (Kimiti), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12902938: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12902938"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895059418,
-    "wof:lastmodified":1795735030,
+    "wof:lastmodified":1795933175,
     "wof:name":"Chuchumur",
     "wof:parent_id":1091900861,
     "wof:placetype":"locality",
